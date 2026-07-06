@@ -1,6 +1,6 @@
 package Servicios;
 
-import ConnctionSql.LoginDAO;
+import ConnectionSql.LoginDAO;
 import Modelo.Clases.Usuario;
 
 public class LoginService {

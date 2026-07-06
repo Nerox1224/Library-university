@@ -1,4 +1,4 @@
-package ConnctionSql;
+package ConnectionSql;
 
 import Modelo.Clases.Rol;
 import Modelo.ClasesInterfases.I_ClassDAO;
@@ -12,7 +12,7 @@ import java.util.ArrayList;
 public class RolDAO implements I_ClassDAO<Rol>{
 
     @Override
-    public boolean register(Rol rol) {
+    public boolean register(Rol rol){
         String sql = "insert into rol (rol,NivelAutoridad) values (?,?)";
         try(    Connection con = ConnectionDB.getConexion();
                 PreparedStatement ps = con.prepareStatement(sql,Statement.RETURN_GENERATED_KEYS)){

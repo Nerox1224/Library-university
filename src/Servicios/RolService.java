@@ -1,6 +1,6 @@
 package Servicios;
 
-import ConnctionSql.RolDAO;
+import ConnectionSql.RolDAO;
 import Modelo.Clases.Rol;
 import java.util.List;
 

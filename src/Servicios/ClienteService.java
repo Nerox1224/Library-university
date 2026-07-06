@@ -1,6 +1,6 @@
 package Servicios;
 
-import ConnctionSql.ClienteDAO;
+import ConnectionSql.ClienteDAO;
 import Modelo.Clases.Cliente;
 import java.util.List;
 

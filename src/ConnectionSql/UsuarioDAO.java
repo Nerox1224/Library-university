@@ -1,4 +1,4 @@
-package ConnctionSql;
+package ConnectionSql;
 
 import Modelo.Clases.Rol;
 import Modelo.Clases.Usuario;
@@ -53,7 +53,7 @@ public class UsuarioDAO implements I_ClassDAO<Usuario>{
             return false;
         }
         catch(SQLException e){
-            throw new RuntimeException("Error al resgistar Usuario",e);
+            return false;
         }
     }
     private boolean registerPersona(Usuario user){
@@ -78,7 +78,7 @@ public class UsuarioDAO implements I_ClassDAO<Usuario>{
             return false;
         }
         catch(SQLException e){
-            throw new RuntimeException("Error al resgistar autor",e);
+            return false;
         }
     }
     

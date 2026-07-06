@@ -1,6 +1,6 @@
 package Servicios;
 
-import ConnctionSql.PrestamoDAO;
+import ConnectionSql.PrestamoDAO;
 import Modelo.Clases.LibroCopia;
 import Modelo.Clases.Prestamo;
 import java.util.List;

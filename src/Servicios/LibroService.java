@@ -1,6 +1,6 @@
 package Servicios;
 
-import ConnctionSql.LibroDAO;
+import ConnectionSql.LibroDAO;
 import Modelo.Clases.Libro;
 import Modelo.Clases.LibroCopia;
 import java.util.List;

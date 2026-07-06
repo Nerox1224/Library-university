@@ -1,4 +1,4 @@
-package ConnctionSql;
+package ConnectionSql;
 
 import Modelo.Clases.Autor;
 import Modelo.Clases.Editorial;
@@ -87,7 +87,8 @@ public class LibroDAO implements I_ClassDAO<Libro>{
     public ArrayList<Libro> loadData(){
         ArrayList<Libro> lista = new ArrayList<>();
         String sql = "select  l.IdLibro, l.Codigo,l.Titulo,e.IdEditorial,"
-                + "e.Nombre,e.Codigo as codigoEditorial,e.FechaFundacion from libro l join editorial e on l.IdEditorial = e.IdEditorial";
+                + "e.Nombre,e.Codigo as codigoEditorial,e.FechaFundacion from libro l "
+                + "join editorial e on l.IdEditorial = e.IdEditorial";
         try(Connection con = ConnectionDB.getConexion()){
             Statement st = con.createStatement();
             ResultSet rs = st.executeQuery(sql);

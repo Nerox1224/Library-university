@@ -1,6 +1,6 @@
 package Servicios;
 
-import ConnctionSql.AutorDAO;
+import ConnectionSql.AutorDAO;
 import Modelo.Clases.Autor;
 import java.util.List;
 

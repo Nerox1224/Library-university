@@ -1,4 +1,4 @@
-package ConnctionSql;
+package ConnectionSql;
 
 import Modelo.Clases.Genero;
 import Modelo.ClasesInterfases.I_ClassDAO;

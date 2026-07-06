@@ -1,8 +1,9 @@
-package ConnctionSql;
+package ConnectionSql;
 
 import Modelo.Clases.Editorial;
 import Modelo.Clases.LibroCopia;
 import Modelo.Clases.Prestamo;
+import Modelo.ClasesInterfases.I_ClassDAO;
 import Principal.UserLogin;
 import java.sql.CallableStatement;
 import java.sql.Connection;
@@ -13,8 +14,9 @@ import java.sql.Statement;
 import java.util.ArrayList;
 import java.util.List;
 
-public class PrestamoDAO {
+public class PrestamoDAO implements I_ClassDAO<Prestamo>{
     
+    @Override
     public List<Prestamo> loadData(){
         List<Prestamo> data = new ArrayList<>();
         String sql = "select p.IdPrestamo,p.FechaPrestamo,p.FechaLimite,p.FechaDevuelto,p.Mora,p.EstadoMora,pe.DNI,pe.Nombre,c.IdCliente from prestamos p "
@@ -186,5 +188,15 @@ public class PrestamoDAO {
         catch(SQLException e){
             throw new RuntimeException(e);
         }
+    }
+
+    @Override
+    public boolean register(Prestamo obj) {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
+
+    @Override
+    public boolean delete(int id) {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
 }

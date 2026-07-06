@@ -1,6 +1,6 @@
 package Servicios;
 
-import ConnctionSql.GeneroDAO;
+import ConnectionSql.GeneroDAO;
 import java.util.List;
 import Modelo.Clases.Genero;
 

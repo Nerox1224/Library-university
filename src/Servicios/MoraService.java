@@ -1,6 +1,6 @@
 package Servicios;
 
-import ConnctionSql.MoraDAO;
+import ConnectionSql.MoraDAO;
 import java.math.BigDecimal;
 
 public class MoraService {

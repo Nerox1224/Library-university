@@ -1,6 +1,6 @@
 package Servicios;
 
-import ConnctionSql.EditorialDAO;
+import ConnectionSql.EditorialDAO;
 import Modelo.Clases.Editorial;
 import java.util.List;
 
