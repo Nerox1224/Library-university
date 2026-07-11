@@ -6,6 +6,7 @@ import Controlador.ControllerPrestamo;
 import Controlador.controllerComponents.TableController;
 import Modelo.Clases.Cliente;
 import Modelo.Clases.LibroCopia;
+import Principal.UserLogin;
 import java.util.ArrayList;
 import java.util.List;
 import javax.swing.JOptionPane;

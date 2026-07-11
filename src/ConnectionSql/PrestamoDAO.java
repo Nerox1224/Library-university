@@ -89,7 +89,7 @@ public class PrestamoDAO implements I_ClassDAO<Prestamo>{
         String sql = "insert into prestamos (FechaLimite, IdUsuario, IdCliente) values (DATE_ADD(CURDATE(), INTERVAL 7 DAY), ?, ?)";
         try(    Connection con = ConnectionDB.getConexion();
                 PreparedStatement ps = con.prepareStatement(sql,Statement.RETURN_GENERATED_KEYS)){
-            ps.setInt(1, UserLogin.user.getId());
+            ps.setInt(1, UserLogin.user.getIdU());
             ps.setInt(2, id_client);
             int numRwo = ps.executeUpdate();
             if (numRwo > 0){
